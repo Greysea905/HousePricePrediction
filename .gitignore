@@ -1,0 +1,7 @@
+house_env/
+output/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
